@@ -1,73 +1,79 @@
-# React + TypeScript + Vite
+# 📌 Project Tracker (Kanban Board)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully functional task management application built using **React + TypeScript**, featuring Kanban, List, and Timeline views with drag-and-drop functionality.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+### 📊 Views
+- ✅ Kanban Board (Drag & Drop between columns)
+- ✅ List View (Table format with actions)
+- ✅ Timeline View (Visual progress representation)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+### 🧩 Task Management
+- ➕ Add Task
+- ✏️ Edit Task
+- ❌ Delete Task
+- 🔄 Move tasks across statuses (drag & drop)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 📌 Task Properties
+- Title
+- Status (Todo, In Progress, Review, Done)
+- Priority (Low, Medium, High)
+- Due Date
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🔍 Filters & Search
+- Instant filtering (no submit button)
+- Filter by:
+  - Status
+  - Priority
+- Clear filters option
+- (Optional) URL-based filter persistence
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### 📦 State Management
+- React Context + useReducer
+- Centralized task management
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+### 💾 Persistence
+- LocalStorage used to store tasks
+- Data persists after refresh
+
+---
+
+### 🎯 Edge Cases Handled
+- Empty Kanban columns show proper UI
+- Empty List view shows meaningful message
+- Tasks due today → labeled as "Due Today"
+- Overdue tasks → show number of overdue days
+
+---
+
+### 🎨 UI/UX
+- Built using Tailwind CSS
+- Fully responsive (Desktop + Tablet)
+- Smooth drag experience
+- Proper cursor interactions
+
+---
+
+## 🛠️ Tech Stack
+
+- React
+- TypeScript
+- Tailwind CSS
+- Context API + useReducer
+
+---
+
+## 📁 Project Structure
